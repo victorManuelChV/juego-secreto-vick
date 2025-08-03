@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@700&family=Inter:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>JS Game</title>
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="container__contenido">
+            <div class="container__informaciones">
+                <div class="container__texto">
+                    <h1></h1> <!--titulo-->
+                    <p class="texto__parrafo"></p> <!--parrafos-->
+                </div>
+                <input type="number" id="valorUsuario" min="1" max="10" class="container__input"> <!--le colocamos un identificador "id" al input por si despues
+                añadimos algun otro input y lo podamos llamar de mejor manera desde JS-->
+                <!--con el type="number" ya esta restringiendo que el usuario no introduza un string, por lo tanto esta entrada sera un valor
+                numerico-->
+                <div class="chute container__botones">
+                    <button onclick="verificarIntento();" class="container__boton">Intentar</button> <!--Los eventos siempre empiezan con el sufujo "on" en este caso
+                    utilizaremos "onclick" y dentro de ella vamos a definir el nombre de nuestra funcion, con el nombre "intentoDeUsuario()",
+                    ya que no es recomendable escribir todo el codigo dentro de click y esta funcion lo definiremos desde JS-->
+                    <button onclick="reiniciarJuego();" class="container__boton" id="reiniciar" disabled>Nuevo juego</button> <!--el atributo disabled 
+                    "id="reiniciar" disabled>Nuevo juego</button>""
+                    hace que el boton este inactivo, si lo quitamos, se activa, pero se quitara desde JS para hacer interactivo con el usuario 
+                    y no siempre este activado, si no que se active hasta que termine de jugar--> 
+                </div>
+            </div>
+            <img src="./img/ia.png" alt="Una persona mirando a la izquierda" class="container__imagen-persona" />
+        </div>
+    </div>
+<script src = "app.js"></script>
+
+<script src="app.js" defer></script>
+</body>
+
+</html>
